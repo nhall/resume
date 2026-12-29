@@ -29,7 +29,7 @@
 	"overrides": {
 		"brace-expansion": ">=5.0.12",
 		"liquidjs": ">=10.25.7",
-		"axios": ">=1.21.0",
+		"axios": ">=1.22.0",
 		"simple-git": ">=4.0.2",
 		"vite": ">=8.0.5",
 		"follow-redirects": ">=1.16.1",
